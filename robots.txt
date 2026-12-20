@@ -11,7 +11,10 @@ Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /guides/
 Allow: /products/
+Allow: /destinations/
 Allow: /images/
+Allow: /favicon.ico
+Allow: /logo.png
 Disallow: /admin.html
 Disallow: /letterhead.html
 Disallow: /*.sql

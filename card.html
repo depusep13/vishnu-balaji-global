@@ -949,6 +949,19 @@
       }
     }
   </style>
+  <meta name="application-name" content="Vishnu Balaji Global">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-68WJRNMND5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-68WJRNMND5');
+  </script>
+  <meta property="og:site_name" content="Vishnu Balaji Global">
 </head>
 <body>
 
@@ -1085,7 +1098,7 @@
         <div class="section-title"><i class="fa-solid fa-qrcode"></i> Backside QR Code</div>
         <div class="form-group">
           <label for="inputQrData">QR Redirect URL / Data</label>
-          <input type="text" id="inputQrData" value="https://vishnubalajiglobal.com" oninput="updateLivePreview()">
+          <input type="text" id="inputQrData" value="https://www.vishnubalajiglobal.com" oninput="updateLivePreview()">
         </div>
 
       </div>
@@ -1161,7 +1174,7 @@
 
           <div class="card-back-right" id="backRightSection">
             <img src="logo.png" alt="Company Logo" class="back-logo co-logo">
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://vishnubalajiglobal.com" alt="QR Code" class="back-qr" id="prevQr">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.vishnubalajiglobal.com" alt="QR Code" class="back-qr" id="prevQr">
           </div>
 
           <!-- Bottom Credentials Row -->
@@ -1305,7 +1318,7 @@
       toggleContactElement('rowAddress', 'prevAddress', address);
 
       // 6. QR Code Redirect
-      const qrData = document.getElementById('inputQrData').value.trim() || 'https://vishnubalajiglobal.com';
+      const qrData = document.getElementById('inputQrData').value.trim() || 'https://www.vishnubalajiglobal.com';
       const encodedData = encodeURIComponent(qrData);
       const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodedData}`;
       
@@ -1369,7 +1382,7 @@
         document.getElementById('inputProducts').value = '';
         document.getElementById('inputIEC').value = '';
         document.getElementById('inputGST').value = '';
-        document.getElementById('inputQrData').value = 'https://vishnubalajiglobal.com';
+        document.getElementById('inputQrData').value = 'https://www.vishnubalajiglobal.com';
         updateLivePreview();
       }
     }
@@ -1390,7 +1403,7 @@
       document.getElementById('inputLinkedIn').value = 'linkedin.com/in/sandeep-solanke';
       document.getElementById('inputWebsite').value = 'vishnubalajiglobal.com';
       document.getElementById('inputAddress').value = 'Hyderabad, Telangana, India';
-      document.getElementById('inputQrData').value = 'https://vishnubalajiglobal.com';
+      document.getElementById('inputQrData').value = 'https://www.vishnubalajiglobal.com';
       resetLogo();
       
       updateLivePreview();
