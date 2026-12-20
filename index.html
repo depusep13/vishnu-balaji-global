@@ -49,12 +49,16 @@
   <link rel="alternate" hreflang="en-SA" href="https://www.vishnubalajiglobal.com/" />
   <link rel="alternate" hreflang="en-US" href="https://www.vishnubalajiglobal.com/" />
   <link rel="alternate" hreflang="en-GB" href="https://www.vishnubalajiglobal.com/" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
+    rel="preload"
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
-    rel="stylesheet">
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 
   <script type="application/ld+json">
   {
@@ -723,7 +727,7 @@
       margin-top: 3px;
     }
 
-    .about-highlight-item div h4 {
+    .about-highlight-item div h3 {
       font-size: 16px;
       font-weight: 700;
       margin-bottom: 4px;
@@ -2051,7 +2055,7 @@
     }
 
     .footer-brand p {
-      color: rgba(255, 255, 255, 0.6);
+      color: #cbd5e1;
       font-size: 14px;
       line-height: 1.6;
       margin-bottom: 24px;
@@ -2100,7 +2104,7 @@
     }
 
     .footer-links a {
-      color: rgba(255, 255, 255, 0.7);
+      color: #cbd5e1;
       font-size: 14px;
       transition: color 0.3s ease;
     }
@@ -2121,7 +2125,7 @@
 
     .footer-contact p {
       font-size: 14px;
-      color: rgba(255, 255, 255, 0.7);
+      color: #cbd5e1;
       margin-bottom: 12px;
       display: flex;
       align-items: center;
@@ -2141,13 +2145,13 @@
       max-width: 1200px;
       margin: 0 auto;
       font-size: 13px;
-      color: rgba(255, 255, 255, 0.5);
+      color: #cbd5e1;
       flex-wrap: wrap;
       gap: 20px;
     }
 
     .footer-bottom a {
-      color: rgba(255, 255, 255, 0.5);
+      color: #cbd5e1;
     }
 
     .footer-bottom a:hover {
@@ -2479,7 +2483,7 @@
     }
 
     .chat-close {
-      color: rgba(255, 255, 255, 0.6);
+      color: #e2e8f0;
       cursor: pointer;
       font-size: 16px;
       transition: color 0.3s ease;
@@ -2911,14 +2915,14 @@
   <!-- Navigation Header -->
   <header id="navbar">
     <a href="#home" class="logo">
-      <img src="logo.png" alt="Vishnu Balaji Global Logo">
+      <img src="logo.png" alt="Vishnu Balaji Global Logo" width="305" height="305">
       <div class="logo-text">
         <span class="brand-title" style="font-size: 1.35rem; font-weight: 800; color: #fff; line-height: 1.1; letter-spacing: -0.02em; display: block;">Vishnu Balaji</span>
         <span>Global Imports & Exports</span>
       </div>
     </a>
 
-    <div class="menu-toggle" id="menuToggle">
+    <div class="menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Toggle navigation menu" onkeydown="if(event.key==='Enter'||event.key===' ')this.click()">
       <i class="fas fa-bars"></i>
     </div>
 
@@ -2932,7 +2936,7 @@
       <a href="#contact">Contact</a>
       <div class="lang-selector-container">
         <i class="fas fa-globe lang-icon"></i>
-        <select id="customLanguageSelect" onchange="changeLanguage(this.value)" class="lang-select">
+        <select id="customLanguageSelect" onchange="changeLanguage(this.value)" class="lang-select" aria-label="Select website language">
           <option value="en">English (EN)</option>
           <option value="hi">हिन्दी (HI)</option>
           <option value="mr">मराठी (MR)</option>
@@ -2952,8 +2956,9 @@
 
   <!-- Hero Section -->
   <section id="home" class="hero">
-    <video autoplay muted loop playsinline poster="images/worldmap.png">
+    <video autoplay muted loop playsinline preload="metadata" poster="images/worldmap.png" aria-label="Vishnu Balaji Global Indian agricultural commodities export showcase">
       <source src="hero.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English captions" default>
     </video>
     <div class="hero-overlay"></div>
     <div class="hero-grid"></div>
@@ -2992,14 +2997,14 @@
           <div class="about-highlight-item">
             <i class="fas fa-clipboard-check"></i>
             <div>
-              <h4>Rigid Quality Inspections</h4>
+              <h3>Rigid Quality Inspections</h3>
               <p>Phytosanitary clearances & independent SGS/Intertek audits prior to container sealing.</p>
             </div>
           </div>
           <div class="about-highlight-item">
             <i class="fas fa-boxes"></i>
             <div>
-              <h4>Export-Grade Packaging</h4>
+              <h3>Export-Grade Packaging</h3>
               <p>From customized retail consumer pouches (1kg to 10kg) to bulk 25kg/50kg laminated PP sacks.</p>
             </div>
           </div>
@@ -3012,7 +3017,7 @@
 
       <div class="about-image-wrapper">
         <div class="about-frame">
-          <img src="images/wheat.jpg" alt="Indian Export Wheat Processing">
+          <img src="images/wheat.jpg" alt="Indian Export Wheat Processing" width="1536" height="1024" loading="lazy">
         </div>
 
       </div>
@@ -3194,7 +3199,7 @@
       </div>
 
       <div class="map-container">
-        <img src="images/worldmap.png" alt="Vishnu Balaji Global Export Map">
+        <img src="images/worldmap.png" alt="Vishnu Balaji Global Export Map" width="740" height="687" loading="lazy">
         <!-- Animated Pulsing dots -->
         <div class="map-pulse pulse-india" title="India Origin Hub"></div>
         <div class="map-pulse pulse-me" title="Middle East Destinations"></div>
@@ -3228,7 +3233,7 @@
       <!-- Product 1: Premium Wheat -->
       <div class="product-card" data-category="grains">
         <div class="product-image-box">
-          <img src="images/wheat.jpg" alt="Premium Wheat">
+          <img src="images/wheat.jpg" alt="Premium Wheat" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Rice & Grains</div>
         </div>
         <div class="product-info-box">
@@ -3251,14 +3256,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Premium Wheat')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('wheat')">Specs</button>
           </div>
-          <a href="products/wheat.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/wheat.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Premium Wheat" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 2: 1121 Basmati Rice -->
       <div class="product-card" data-category="grains">
         <div class="product-image-box">
-          <img src="images/basmati.jpg" alt="1121 Basmati Rice">
+          <img src="images/basmati.jpg" alt="1121 Basmati Rice" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Rice & Grains</div>
         </div>
         <div class="product-info-box">
@@ -3281,14 +3286,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('1121 Basmati Rice')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('basmati')">Specs</button>
           </div>
-          <a href="products/1121-basmati-rice.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/1121-basmati-rice.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for 1121 Basmati Rice" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 3: Non-Basmati Rice -->
       <div class="product-card" data-category="grains">
         <div class="product-image-box">
-          <img src="images/nonbasmati.jpg" alt="Non-Basmati Rice">
+          <img src="images/nonbasmati.jpg" alt="Non-Basmati Rice" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Rice & Grains</div>
         </div>
         <div class="product-info-box">
@@ -3311,14 +3316,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Non-Basmati Rice')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('nonbasmati')">Specs</button>
           </div>
-          <a href="products/non-basmati-rice.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/non-basmati-rice.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Non-Basmati Rice" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 4: Green Tender Coconuts -->
       <div class="product-card" data-category="produce">
         <div class="product-image-box">
-          <img src="images/coconuts.png" alt="Green Tender Coconuts">
+          <img src="images/coconuts.png" alt="Green Tender Coconuts" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Fresh Produce</div>
         </div>
         <div class="product-info-box">
@@ -3341,14 +3346,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Green Tender Coconuts')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('coconuts')">Specs</button>
           </div>
-          <a href="products/green-tender-coconuts.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/green-tender-coconuts.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Green Tender Coconuts" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 5: Onions -->
       <div class="product-card" data-category="produce">
         <div class="product-image-box">
-          <img src="images/onions.jpg" alt="Maharashtra Onions">
+          <img src="images/onions.jpg" alt="Maharashtra Onions" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Fresh Produce</div>
         </div>
         <div class="product-info-box">
@@ -3371,14 +3376,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Maharashtra Onions')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('onions')">Specs</button>
           </div>
-          <a href="products/maharashtra-onions.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/maharashtra-onions.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Maharashtra Onions" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 6: Pure Turmeric -->
       <div class="product-card" data-category="spices">
         <div class="product-image-box">
-          <img src="images/turmeric.jpg" alt="Pure Turmeric">
+          <img src="images/turmeric.jpg" alt="Pure Turmeric" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Spices</div>
         </div>
         <div class="product-info-box">
@@ -3401,14 +3406,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Pure Turmeric')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('turmeric')">Specs</button>
           </div>
-          <a href="products/turmeric.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/turmeric.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Pure Turmeric" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 7: Dry Red Chilli -->
       <div class="product-card" data-category="spices">
         <div class="product-image-box">
-          <img src="images/chilli.jpg" alt="Dry Red Chilli">
+          <img src="images/chilli.jpg" alt="Dry Red Chilli" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Spices</div>
         </div>
         <div class="product-info-box">
@@ -3431,14 +3436,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Dry Red Chilli')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('chilli')">Specs</button>
           </div>
-          <a href="products/dry-red-chilli.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/dry-red-chilli.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Dry Red Chilli" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 8: Premium Assorted Spices -->
       <div class="product-card" data-category="spices">
         <div class="product-image-box">
-          <img src="images/spices.png" alt="Indian Spices">
+          <img src="images/spices.png" alt="Indian Spices" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Spices</div>
         </div>
         <div class="product-info-box">
@@ -3461,14 +3466,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Indian Spices')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('spices')">Specs</button>
           </div>
-          <a href="products/indian-spices.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/indian-spices.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Indian Spices" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 9: Pulses & Grains -->
       <div class="product-card" data-category="pulses">
         <div class="product-image-box">
-          <img src="images/pulses.jpg" alt="Pulses and Grains">
+          <img src="images/pulses.jpg" alt="Pulses and Grains" width="1536" height="1024" loading="lazy">
           <div class="product-badge">Pulses</div>
         </div>
         <div class="product-info-box">
@@ -3501,7 +3506,7 @@
       <!-- Product 10: Sorghum -->
       <div class="product-card" data-category="grains">
         <div class="product-image-box">
-          <img src="images/sorghum.png" alt="Premium Sorghum Grains">
+          <img src="images/sorghum.png" alt="Premium Sorghum Grains" width="1024" height="1024" loading="lazy">
           <div class="product-badge">Rice & Grains</div>
         </div>
         <div class="product-info-box">
@@ -3524,14 +3529,14 @@
             <button class="btn btn-quote" onclick="inquireProduct('Sorghum')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('sorghum')">Specs</button>
           </div>
-          <a href="products/sorghum-millets.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/sorghum-millets.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Premium Sorghum" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
 
       <!-- Product 11: Millets -->
       <div class="product-card" data-category="grains">
         <div class="product-image-box">
-          <img src="images/millets.png" alt="Export Grade Indian Millets">
+          <img src="images/millets.png" alt="Export Grade Indian Millets" width="1024" height="1024" loading="lazy">
           <div class="product-badge">Rice & Grains</div>
         </div>
         <div class="product-info-box">
@@ -3554,7 +3559,7 @@
             <button class="btn btn-quote" onclick="inquireProduct('Millets')">Inquire Now</button>
             <button class="btn btn-details" onclick="openDetails('millets')">Specs</button>
           </div>
-          <a href="products/sorghum-millets.html" class="product-card-deep-link" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
+          <a href="products/sorghum-millets.html" class="product-card-deep-link" aria-label="Full Specifications and Export Details for Indian Millets" style="display: block; text-align: center; margin-top: 10px; font-size: 0.8rem; font-weight: 700; color: var(--accent); text-decoration: none; padding: 6px 0; border: 1px solid rgba(212,175,55,0.25); border-radius: 4px; transition: all 0.2s;"><i class="fas fa-file-alt"></i> Full Specifications & Export Details &rarr;</a>
         </div>
       </div>
     </div>
@@ -3934,9 +3939,7 @@
         <p>Direct farm-to-shipment agricultural commodity solutions from India. Exporting premium grain, fresh produce,
           and spice varieties under ISO-grade logistics inspection standards.</p>
         <div class="footer-socials">
-          <a href="https://vishnubalajiglobal.linker.store/",
-      "https://fieo.globallinker.com/",
-      "https://wa.me/919160666483" aria-label="WhatsApp Link"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/919160666483" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Link"><i class="fab fa-whatsapp"></i></a>
           <a href="mailto:sales@vishnubalajiglobal.com,depu.sep13@gmail.com" aria-label="Email Link"><i class="fas fa-envelope"></i></a>
         </div>
         <div class="footer-badges" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
@@ -3992,7 +3995,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p>© 2026 Vishnu Balaji Global Imports & Exports. All rights reserved. | <a href="privacy-policy.html" style="color: rgba(255, 255, 255, 0.65); text-decoration: none; margin: 0 6px;">Privacy Policy</a> | <a href="terms.html" style="color: rgba(255, 255, 255, 0.65); text-decoration: none; margin: 0 6px;">Terms of Export</a> | <a href="admin.html" target="_blank" style="color: rgba(255, 255, 255, 0.45); text-decoration: none; font-weight: 600; margin-left: 5px; transition: color 0.3s;" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='rgba(255, 255, 255, 0.45)'">Staff Login <i class="fas fa-lock" style="font-size: 10px; margin-left: 2px;"></i></a></p>
+      <p>© 2026 Vishnu Balaji Global Imports & Exports. All rights reserved. | <a href="privacy-policy.html" style="color: #cbd5e1; text-decoration: underline; text-underline-offset: 3px; margin: 0 6px;">Privacy Policy</a> | <a href="terms.html" style="color: #cbd5e1; text-decoration: underline; text-underline-offset: 3px; margin: 0 6px;">Terms of Export</a> | <a href="admin.html" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; margin-left: 5px; transition: color 0.3s;" onmouseover="this.style.color='#d4af37'" onmouseout="this.style.color='#cbd5e1'">Staff Login <i class="fas fa-lock" style="font-size: 10px; margin-left: 2px;"></i></a></p>
       <p><a href="#home">Back to Top <i class="fas fa-arrow-up"></i></a></p>
     </div>
   </footer>
@@ -4007,7 +4010,7 @@
           <span class="chat-status"><span class="status-dot"></span> Online</span>
         </div>
       </div>
-      <div class="chat-close" onclick="toggleChatbot()"><i class="fas fa-times"></i></div>
+      <div class="chat-close" onclick="toggleChatbot()" role="button" tabindex="0" aria-label="Close Trade Assistant" onkeydown="if(event.key==='Enter'||event.key===' ')toggleChatbot()"><i class="fas fa-times"></i></div>
     </div>
 
     <div class="chat-body" id="chatBody">
@@ -4019,14 +4022,14 @@
     </div>
 
     <div class="chat-footer">
-      <input type="text" id="chatInput" placeholder="Ask a trade question..."
+      <input type="text" id="chatInput" placeholder="Ask a trade question..." aria-label="Ask a trade question"
         onkeydown="if(event.key === 'Enter') sendChatMessage()">
-      <button id="chatSendBtn" onclick="sendChatMessage()"><i class="fas fa-paper-plane"></i></button>
+      <button id="chatSendBtn" type="button" onclick="sendChatMessage()" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
     </div>
   </div>
 
   <!-- Chatbot Floating Toggle Button -->
-  <div id="chatbotToggle" class="chatbot-toggle" onclick="toggleChatbot()" title="Chat with Trade Assistant">
+  <div id="chatbotToggle" class="chatbot-toggle" onclick="toggleChatbot()" title="Chat with Trade Assistant" role="button" tabindex="0" aria-label="Open Trade Assistant chat" onkeydown="if(event.key==='Enter'||event.key===' ')toggleChatbot()">
     <div class="chatbot-toggle-pulse"></div>
     <i class="fas fa-comments"></i>
   </div>
@@ -4034,7 +4037,7 @@
   <!-- Product Detail Modal -->
   <div id="productModal" class="modal">
     <div class="modal-content">
-      <div class="close-modal" onclick="closeModal()"><i class="fas fa-times"></i></div>
+      <div class="close-modal" onclick="closeModal()" role="button" tabindex="0" aria-label="Close product details modal" onkeydown="if(event.key==='Enter'||event.key===' ')closeModal()"><i class="fas fa-times"></i></div>
       <div class="modal-body">
         <div class="modal-product-visual">
           <img id="modalImg" src="" alt="Product" class="modal-product-image">
@@ -4098,19 +4101,21 @@
       }
     }
 
-    // SCROLL REVEAL TRIGGERS
+    // SCROLL REVEAL TRIGGERS (IntersectionObserver avoids forced reflows)
     const revealElements = document.querySelectorAll(".reveal");
-    const revealOnScroll = () => {
-      const triggerBottom = window.innerHeight * 0.88;
-      revealElements.forEach(el => {
-        const elTop = el.getBoundingClientRect().top;
-        if (elTop < triggerBottom) {
-          el.classList.add("active");
-        }
-      });
-    };
-    window.addEventListener("scroll", revealOnScroll);
-    revealOnScroll(); // Trigger initial view
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -12% 0px" });
+      revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+      revealElements.forEach(el => el.classList.add("active"));
+    }
 
     // NAVBAR SCROLL HEIGHT TRANSITION
     window.addEventListener("scroll", function () {
