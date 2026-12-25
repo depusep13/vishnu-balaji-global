@@ -82,7 +82,7 @@ document.addEventListener("DOMContentLoaded", function () {
         `Quantity: ${payload.quantity} ${payload.unit}\n` +
         `Destination Port: ${payload.destination_port}\n` +
         `Details: ${payload.message}\n`;
-      const mailtoUrl = `mailto:sales@vishnubalajiglobal.com,depu.sep13@gmail.com?subject=${encodeURIComponent(emailSubj)}&body=${encodeURIComponent(emailBody)}`;
+      const mailtoUrl = `mailto:sales@vishnubalajiglobal.com,sandeep.solanke@vishnubalajiglobal.com?subject=${encodeURIComponent(emailSubj)}&body=${encodeURIComponent(emailBody)}`;
 
       // 3. Background dispatch via FormSubmit API
       const mailData = new FormData();
@@ -96,7 +96,7 @@ document.addEventListener("DOMContentLoaded", function () {
       mailData.append("Message", payload.message);
       mailData.append("_subject", `RFQ: ${payload.product} from ${payload.name}`);
       mailData.append("_captcha", "false");
-      mailData.append("_cc", "depu.sep13@gmail.com");
+      // Primary Zoho inbox sales@vishnubalajiglobal.com receives all FormSubmit alerts
 
       fetch("https://formsubmit.co/ajax/sales@vishnubalajiglobal.com", {
         method: "POST",
@@ -107,8 +107,8 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       // 4. Background Supabase Log (using public anon key if configured)
-      const supabaseUrl = "https://jvjfzqfbrklmydkaxsjp.supabase.co/rest/v1/inquiries";
-      const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp2amZ6cWZicmtsbXlka2F4c2pwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM2MTcwNjksImV4cCI6MjA5OTE5MzA2OX0.FtzbsNm5VWtcWw1U7xRIXpfm4CPcdoRXzGW1nP5_D-M";
+      const supabaseUrl = "https://kthviswtxmlbtkpsojnq.supabase.co/rest/v1/inquiries";
+      const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt0aHZpc3d0eG1sYnRrcHNvam5xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyMTY5ODksImV4cCI6MjExMzc5Mjk4OX0.kj8s-Up4uXM8s8K7CKNuHnVX8gKCmQdEJXZLa-ifpqQ";
 
       fetch(supabaseUrl, {
         method: "POST",
