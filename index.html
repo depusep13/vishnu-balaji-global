@@ -104,13 +104,22 @@
       "@type": "Person",
       "name": "Sandeep Solanke"
     },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+91-9160666483",
-      "contactType": "sales",
-      "areaServed": "Worldwide",
-      "availableLanguage": ["English", "Hindi", "Marathi"]
-    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-9160666483",
+        "contactType": "sales",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["English", "Hindi", "Marathi"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-6302521121",
+        "contactType": "WhatsApp Trade Desk",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["English", "Hindi", "Marathi"]
+      }
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "G-34, Endeco Lakeview, Sai Nagar, Hafeezpet",
@@ -123,7 +132,7 @@
       "https://g.page/r/CQvoNYCFEuj6EBM/review",
       "https://vishnubalajiglobal.linker.store/",
       "https://fieo.globallinker.com/",
-      "https://wa.me/919160666483"
+      "https://wa.me/916302521121"
     ],
     "knowsAbout": [
       "Agricultural Commodities",
@@ -2904,7 +2913,7 @@
   </div>
 
   <!-- Floating WhatsApp Button -->
-  <a href="https://api.whatsapp.com/send?phone=919160666483&text=Hello%20I%20am%20interested%20in%20your%20products"
+  <a href="https://api.whatsapp.com/send?phone=916302521121&text=Hello%20I%20am%20interested%20in%20your%20products"
     class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
     <div class="whatsapp-btn-pulse"></div>
     <i class="fab fa-whatsapp"></i>
@@ -3646,8 +3655,11 @@
         <div class="contact-detail-row">
           <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
           <div class="contact-detail-content">
-            <h4>Call / WhatsApp</h4>
-            <p><a href="https://wa.me/919160666483" target="_blank" rel="noopener noreferrer">+91 91606 66483</a></p>
+            <h4>Call &amp; WhatsApp Desk</h4>
+            <p>
+              <a href="tel:+919160666483">Call: +91 91606 66483</a><br>
+              <a href="https://wa.me/916302521121" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" style="color: #25D366; margin-right: 4px;"></i>WhatsApp: +91 63025 21121</a>
+            </p>
           </div>
         </div>
 
@@ -3937,7 +3949,7 @@
         <p>Direct farm-to-shipment agricultural commodity solutions from India. Exporting premium grain, fresh produce,
           and spice varieties under ISO-grade logistics inspection standards.</p>
         <div class="footer-socials">
-          <a href="https://wa.me/919160666483" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Link"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/916302521121" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Link"><i class="fab fa-whatsapp"></i></a>
           <a href="mailto:sales@vishnubalajiglobal.com,sandeep.solanke@vishnubalajiglobal.com" aria-label="Email Link"><i class="fas fa-envelope"></i></a>
         </div>
         <div class="footer-badges" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
@@ -3986,6 +3998,7 @@
         <h3>Global Office</h3>
         <p><i class="fas fa-user-circle"></i> Sandeep Solanke</p>
         <p><i class="fas fa-phone-alt"></i> +91 91606 66483</p>
+        <p><a href="https://wa.me/916302521121" target="_blank" rel="noopener noreferrer" style="color: inherit;"><i class="fab fa-whatsapp" style="color: #25D366;"></i> +91 63025 21121</a></p>
         <p><i class="fas fa-envelope"></i> sales@vishnubalajiglobal.com</p>
         <p><i class="fas fa-envelope"></i> sandeep.solanke@vishnubalajiglobal.com</p>
         <p><i class="fas fa-map-marker-alt"></i> G-34, Endeco Lakeview, Sai Nagar, Hafeezpet, Hyderabad, Telangana 500049, India</p>
@@ -4531,7 +4544,7 @@ ${payload.message || "Requesting catalog specification validation."}
 Requested Catalog: https://www.vishnubalajiglobal.com/catalogue.pdf
 -----------------------------`;
 
-      const whatsappUrl = "https://wa.me/919160666483?text=" + encodeURIComponent(whatsappMessage);
+      const whatsappUrl = "https://wa.me/916302521121?text=" + encodeURIComponent(whatsappMessage);
       const emailMailto = `mailto:sales@vishnubalajiglobal.com,sandeep.solanke@vishnubalajiglobal.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
 
       // Update success screen buttons
@@ -4701,7 +4714,7 @@ Requested Catalog: https://www.vishnubalajiglobal.com/catalogue.pdf
 
       payment: "We support standard global trade payment terms:\n1. *L/C*: 100% Irrevocable Letter of Credit at sight from prime international banks.\n2. *T/T*: Telegraphic Transfer (e.g. 30% advance deposit, 70% balance against scan of Bill of Lading).",
 
-      contact: "Connect directly with our Trade Director, Sandeep Solanke:\n📞 WhatsApp / Phone: +91 91606 66483\n📧 Email: sales@vishnubalajiglobal.com\n📧 Email: sandeep.solanke@vishnubalajiglobal.com\n\nClick the button below to message immediately on WhatsApp.",
+      contact: "Connect directly with our Trade Director, Sandeep Solanke:\n📞 Call: +91 91606 66483\n💬 WhatsApp: +91 63025 21121\n📧 Email: sales@vishnubalajiglobal.com\n📧 Email: sandeep.solanke@vishnubalajiglobal.com\n\nClick the button below to message immediately on WhatsApp.",
 
       // Specific products specs summary
       basmati_spec: "• *1121 Basmati Rice*: Grain length 8.35mm+, aged 12-24 mos, moisture max 12.5%, broken max 1%. Origin: Haryana/Punjab.",
@@ -5060,7 +5073,7 @@ ${d.message || "Requesting official Proforma Quotation and Spec Sheet."}
 Requested Catalog: https://www.vishnubalajiglobal.com/catalogue.pdf
 -----------------------------`;
 
-      const whatsappUrl = "https://wa.me/919160666483?text=" + encodeURIComponent(whatsappMessage);
+      const whatsappUrl = "https://wa.me/916302521121?text=" + encodeURIComponent(whatsappMessage);
       const emailMailto = `mailto:sales@vishnubalajiglobal.com,sandeep.solanke@vishnubalajiglobal.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
 
       // 3. Background Supabase DB logging
@@ -5331,7 +5344,7 @@ Requested Catalog: https://www.vishnubalajiglobal.com/catalogue.pdf
           case "waRedirect":
             appendBotMessage("Redirecting you directly to our trade WhatsApp channel...");
             setTimeout(() => {
-              window.open("https://wa.me/919160666483?text=Hello%20I%20am%20interested%20in%20your%20products", "_blank");
+              window.open("https://wa.me/916302521121?text=Hello%20I%20am%20interested%20in%20your%20products", "_blank");
             }, 1000);
             break;
         }
