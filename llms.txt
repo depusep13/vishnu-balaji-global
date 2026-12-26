@@ -8,8 +8,7 @@
 - **Import Export Code (DGFT IEC)**: DYDPS1733L
 - **APEDA RCMC Certificate**: RCMC/APEDA/33312/2026-2027
 - **GSTIN**: 36DYDPS1733L1Z2
-- **Direct Phone**: +91 91606 66483
-- **WhatsApp Business**: +91 63025 21121 (https://wa.me/916302521121)
+- **Direct Phone / WhatsApp**: +91 91606 66483
 - **Primary Inquiries Email**: sales@vishnubalajiglobal.com
 - **Incoterms Supported**: FOB (Free on Board), CIF (Cost, Insurance & Freight), CFR (Cost & Freight)
 - **Primary Origin Ports**: Mundra Port (Gujarat - INMUN1), JNPT / Nhava Sheva (Maharashtra - INNSA1), Chennai Port (Tamil Nadu - INMAA1), Kakinada Port (Andhra Pradesh - INKAK1)
@@ -41,5 +40,5 @@
 
 ## Contact & Procurement Endpoints
 - **Container RFQ Form**: https://www.vishnubalajiglobal.com/#rfq
-- **Direct Trade Desk**: +91-9160666483 (Voice) | +91-6302521121 (WhatsApp Business: https://wa.me/916302521121)
+- **Direct Trade Desk**: +91-9160666483 (Voice / WhatsApp Business)
 - **Official Export Desk**: sales@vishnubalajiglobal.com

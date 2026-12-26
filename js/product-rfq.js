@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function () {
         `*Discharge Port:* ${payload.destination_port}\n` +
         `*Requirement:* ${payload.message}\n` +
         `-----------------------------`;
-      const waUrl = "https://wa.me/916302521121?text=" + encodeURIComponent(waText);
+      const waUrl = "https://wa.me/919160666483?text=" + encodeURIComponent(waText);
 
       // 2. Prepare Email Mailto
       const emailSubj = `New Export Inquiry: ${payload.product} - ${payload.name}`;
